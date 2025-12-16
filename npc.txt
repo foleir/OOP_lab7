@@ -1,0 +1,11 @@
+10
+princess NPC_0 412 159
+knight NPC_1 194 259
+princess NPC_2 34 225
+dragon NPC_3 272 289
+knight NPC_4 309 486
+knight NPC_5 170 474
+dragon NPC_6 107 276
+dragon NPC_7 464 451
+dragon NPC_8 150 29
+knight NPC_9 304 485
